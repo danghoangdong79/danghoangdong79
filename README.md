@@ -1,22 +1,16 @@
-# 👋 Hi, I'm Dahodo
+# Dong.DH · Dahodo
 
-## 🚀 About Me
-- 💼 Specializing in automation and workflow optimization
-- 🔧 Main tools: **n8n**, **Google Apps Script**, **Google Sheets**
-- 🎯 Passion: Automating repetitive tasks to save time and boost productivity
+Building lightweight, offline-first native tools for Windows 11 and practical workflow automation.
 
-## 🛠️ Tech Stack & Tools
-- **Workflow Automation**: n8n
-- **Scripting**: Google Apps Script, JavaScript
-- **Data**: Google Sheets, Spreadsheet automation
-- **Integration**: API, Webhooks
+### Featured Projects
 
-## 📫 Connect
-- Website: [dahodo.com](https://dahodo.com)
-- Location: Vietnam
+- **[Dahodo Shot](https://github.com/danghoangdong79/dahodo-shot)** — A `~1.2 MB` pure-Rust screenshot & annotation studio for Windows 11 (`Direct2D GPU` + `Live Acrylic`, CAD revision clouds, 1-click offline Auto-Redact, 4 languages, MIT).
+- **[SmartPaste](https://github.com/danghoangdong79/smartpaste)** — Lightweight sequential multi-line clipboard pasting utility.
+
+### Stack
+
+`Rust` · `Windows Direct2D / Win32` · `TypeScript` · `Python` · `n8n`
 
 ---
-💡 *"Automate what you can, focus on what matters"*
 
----
-🇻🇳 *Chuyên về tự động hóa quy trình làm việc với n8n và Google Apps Script*
+[dahodo.com](https://dahodo.com) · Vietnam
